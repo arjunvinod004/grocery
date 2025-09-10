@@ -1,0 +1,181 @@
+ /* Banner Section */
+      
+
+        .hero-content {
+            padding: 4rem 0;
+        }
+
+        /* Logo Slider Styles */
+        .logo-slider-section {
+            /* background: rgba(255, 255, 255, 0.15); */
+            /* backdrop-filter: blur(10px); */
+            /* border-radius: 15px; */
+            /* padding: 1.5rem; */
+            margin-bottom: 2rem;
+            /* border: 1px solid rgba(255, 255, 255, 0.2); */
+        }
+
+        .logo-carousel {
+             overflow: hidden;
+    position: relative;
+    width: 100%;
+    /* max-width: 130px; */
+    margin: auto;
+        }
+
+        .logo-track {
+            display: flex;
+            animation: logoSlide 20s linear infinite;
+            width: calc(120px * 14); /* 7 logos × 2 for seamless loop */
+        }
+
+        .logo-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes logoSlide {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .brand-logo {
+            width: 80px;
+            height: 80px;
+            margin: 0 20px;
+            flex-shrink: 0;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .brand-logo:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .brand-logo .logo-content {
+            /* width: 65px;
+            height: 65px; */
+            width: 75px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 0.8rem;
+            text-align: center;
+            line-height: 1.1;
+        }
+
+        /* Brand Colors */
+        .mayil { background: linear-gradient(135deg, #4CAF50, #66BB6A); }
+        .daily-delight { background: linear-gradient(135deg, #E91E63, #F06292); }
+        .oceanic { background: linear-gradient(135deg, #2196F3, #42A5F5); }
+        .india-gate { background: linear-gradient(135deg, #8B4513, #A0522D); }
+        .grandma { background: linear-gradient(135deg, #FF5722, #FF7043); }
+        .kitchen-treasure { background: linear-gradient(135deg, #FF9800, #FFB74D); }
+        .specialty { background: linear-gradient(135deg, #795548, #8D6E63); }
+
+        /* Main Heading */
+        .hero-title {
+            font-size: 3rem;
+            color: #534f43;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            font-family: poppins, sans-serif;
+            /* margin-left: 30px; */
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, var(--accent-color), var(--primary-color));
+            border: none;
+            padding: 1rem 3rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 6px 20px rgba(46, 179, 152, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(46, 179, 152, 0.6);
+            color: white;
+        }
+
+        /* Product Showcase */
+        .product-showcase {
+            /* background: rgba(255, 255, 255, 0.9); */
+            border-radius: 20px;
+            padding: 2rem;
+            /* box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15); */
+            /* backdrop-filter: blur(10px); */
+        }
+
+        .product-showcase img{
+            height: 280px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-item {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 10px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #6c757d;
+            transition: all 0.3s ease;
+        }
+
+        .product-item:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #dee2e6, #ced4da);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .brand-logo {
+                width: 60px;
+                height: 60px;
+                margin: 0 10px;
+            }
+            
+            .brand-logo .logo-content {
+                width: 50px;
+                height: 50px;
+                font-size: 0.7rem;
+            }
+            
+            .logo-track {
+                width: calc(80px * 14);
+            }
+        }
+
+        /* Animation pause on mobile touch */
+        @media (hover: none) {
+            .logo-track {
+                animation-play-state: running;
+            }
+        }
